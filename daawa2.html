@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>دعوة — كارت عزومة بتظبطه وتنزّله | Eng Amer Karim · AK125</title>
+<meta name="description" content="صمّم كارت دعوة: العنوان والميعاد والمكان، بألوان وزخارف، ونزّله صورة جاهزة للطبع أو الإرسال.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Eng Amer Karim","identifier":"AK125","url":"https://eng-amer-karim.vercel.app/","sameAs":["https://github.com/amerkarim114-hab","https://www.youtube.com/@Elfolazy","https://www.instagram.com/amer_karim181","https://cv-amer.vercel.app/"]}
+</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:#fdf6f0;color:#3a2b26;line-height:1.7}
+a{color:#a8532f}
+header.top{position:sticky;top:0;z-index:20;background:rgba(253,246,240,.95);border-bottom:1px solid #ecd9cb;backdrop-filter:blur(6px)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+.topbar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:10px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px}
+.logo{width:32px;height:32px;border-radius:8px;background:linear-gradient(135deg,#e8a87c,#a8532f);box-shadow:0 2px 8px rgba(168,83,47,.3)}
+.brand small{display:block;font-weight:600;font-size:11.5px;color:#8a6a58;letter-spacing:.3px}
+nav.main{margin-inline-start:auto;display:flex;gap:6px;flex-wrap:wrap}
+nav.main a{text-decoration:none;color:#5c3d2f;font-size:13.5px;font-weight:700;padding:7px 12px;border-radius:9px;border:1px solid #ecd9cb;background:#fffdfa}
+nav.main a:hover{background:#f7e8dc}
+button.snd{border:1px solid #ecd9cb;background:#fffdfa;border-radius:9px;padding:7px 12px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;color:#5c3d2f}
+button.snd[aria-pressed="true"]{background:#a8532f;color:#fff;border-color:#a8532f}
+section{padding:34px 0}
+h2{font-size:24px;margin:0 0 6px}
+p.lead{color:#8a6a58;margin:0 0 18px;font-size:15px}
+.card{background:#fffdfa;border:1px solid #ecd9cb;border-radius:16px;box-shadow:0 8px 24px rgba(58,43,38,.07);padding:18px}
+#sceneWrap{border-radius:18px;overflow:hidden;border:1px solid #ecd9cb}
+#sceneCanvas{display:block;width:100%;height:250px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+label.row{display:block;margin:0 0 12px}
+label.row span{display:block;font-size:13px;font-weight:700;color:#5c3d2f;margin-bottom:4px}
+input[type=text],input[type=date],input[type=time],textarea{width:100%;background:#fff;border:1px solid #ecd9cb;border-radius:10px;color:#3a2b26;font:inherit;font-size:14px;padding:9px 11px}
+textarea{min-height:70px;resize:vertical}
+.swatches{display:flex;gap:8px;margin:0 0 12px}
+.swatches button{width:30px;height:30px;border-radius:50%;border:2px solid #e2d2c6;cursor:pointer}
+.swatches button[aria-pressed="true"]{border-color:#3a2b26;transform:scale(1.1)}
+.btn{border:0;border-radius:11px;padding:10px 16px;font:inherit;font-weight:800;cursor:pointer;background:linear-gradient(180deg,#c2703f,#a8532f);color:#fff;box-shadow:0 4px 12px rgba(168,83,47,.28)}
+.btn.ghost{background:#f7e8dc;border:1px solid #ecd9cb;color:#5c3d2f;box-shadow:none}
+#cardCanvas{display:block;width:100%;border-radius:12px;border:1px solid #ecd9cb;background:#fff}
+.out{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+.kpi{background:#f7e8dc;border:1px solid #ecd9cb;border-radius:12px;padding:9px 11px}
+.kpi em{display:block;font-style:normal;font-size:11.5px;color:#8a6a58;font-weight:700}
+.kpi b{font-size:17px;color:#a8532f;font-variant-numeric:tabular-nums}
+.note{font-size:12.5px;color:#8a6a58}
+footer{border-top:1px solid #ecd9cb;margin-top:20px;padding:22px 0;color:#8a6a58;font-size:13px}
+footer .fw{display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap topbar">
+  <div class="brand"><span class="logo"></span><span>دعوة<small>Eng Amer Karim · AK125</small></span></div>
+  <nav class="main"><a href="#make">صمّم الكارت</a><a href="#how">إزاي بيشتغل</a></nav>
+  <button class="snd" id="sndBtn" aria-pressed="false">الصوت: مقفول</button>
+</div></header>
+
+<section id="make"><div class="wrap">
+  <h2>كارت دعوة بيتصمم قدامك</h2>
+  <p class="lead">اكتب العنوان والميعاد والمكان، اختار لون، وشوف الكارت بيتظبط — ونزّله صورة جاهزة.</p>
+  <div id="sceneWrap"><canvas id="sceneCanvas"></canvas></div>
+  <div class="grid" style="margin-top:16px">
+    <div class="card">
+      <label class="row"><span>العنوان</span><input id="fTitle" type="text" value="عزومة على العشا" maxlength="40"></label>
+      <label class="row"><span>السطر التاني (اختياري)</span><input id="fSub" type="text" value="جلسة هادية وكلام كتير" maxlength="50"></label>
+      <label class="row"><span>الميعاد</span><input id="fDate" type="date"></label>
+      <label class="row"><span>الساعة</span><input id="fTime" type="time" value="20:00"></label>
+      <label class="row"><span>المكان</span><input id="fPlace" type="text" value="البيت — التراس" maxlength="40"></label>
+      <div class="swatches" id="swatches"></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <button class="btn" id="dl">نزّل الكارت (PNG)</button>
+        <button class="btn ghost" id="reset">رجّع الافتراضي</button>
+      </div>
+      <p class="note" style="margin:12px 0 0" id="msg"></p>
+    </div>
+    <div class="card">
+      <canvas id="cardCanvas"></canvas>
+      <div class="out">
+        <div class="kpi"><em>الميعاد</em><b id="oWhen">—</b></div>
+        <div class="kpi"><em>فاضل</em><b id="oLeft">—</b></div>
+      </div>
+      <p class="note" style="margin:10px 0 0">الكارت بيتنزّل بمقاس 900×1200 بكسل — مناسب للطبع أو الإرسال.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <h2>إزاي بيشتغل</h2>
+  <div class="card">
+    <p style="margin:0 0 8px">الكارت بيترسم على كانفس بمقاس ثابت (900×1200)، وكل خانة بتتكتب في مكانها بحساب مركزي، فالمقاس بيفضل مضبوط مهما كتبت.</p>
+    <p style="margin:0 0 8px">زرار التنزيل بيحوّل الكانفس لصورة PNG على جهازك — مفيش رفع لأي سيرفر.</p>
+    <p class="note" style="margin:0">التاريخ والعربيات: الميعاد بيتحسب بالتاريخ المحلي لجهازك.</p>
+  </div>
+</div></section>
+
+<footer><div class="wrap fw"><div>Eng Amer Karim · AK125</div><div><a href="#make">فوق ↑</a></div></div></footer>
+
+<script>
+(function(){
+  "use strict";
+  var errs=[]; window.addEventListener("error",function(e){errs.push(String(e.message));});
+  var THEMES=[
+    {bg:"#fdf3e7",ink:"#7a3b1e",accent:"#c2703f"},
+    {bg:"#f6eef8",ink:"#5c2a5e",accent:"#9a5ba8"},
+    {bg:"#eef6f4",ink:"#1f4a45",accent:"#3f8f83"},
+    {bg:"#f7f0e6",ink:"#3a3a3a",accent:"#b08d57"},
+    {bg:"#fdeef2",ink:"#7a2338",accent:"#c04a72"}
+  ];
+  var st={theme:0};
+  var el=function(id){return document.getElementById(id);};
+  function pad(n){ return (n<10?"0":"")+n; }
+
+  function defaults(){
+    var d=new Date(Date.now()+7*86400000);
+    el("fDate").value=d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
+  }
+
+  function buildSwatches(){
+    el("swatches").innerHTML=THEMES.map(function(t,i){ return '<button data-i="'+i+'" style="background:'+t.accent+'" aria-pressed="'+(i===st.theme)+'"></button>'; }).join("");
+    var bs=el("swatches").querySelectorAll("button");
+    for(var i=0;i<bs.length;i++){ bs[i].addEventListener("click",function(){
+      st.theme=parseInt(this.getAttribute("data-i"),10);
+      for(var j=0;j<bs.length;j++) bs[j].setAttribute("aria-pressed",String(bs[j]===this));
+      draw();
+    }); }
+  }
+
+  function whenText(){
+    var d=el("fDate").value, t=el("fTime").value;
+    if(!d) return "الميعاد لسه";
+    var dt=new Date(d+"T"+(t||"20:00"));
+    if(isNaN(dt)) return "الميعاد لسه";
+    var days=["الأحد","الاثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت"];
+    return days[dt.getDay()]+" "+dt.getDate()+"/"+(dt.getMonth()+1)+" — "+(t||"20:00");
+  }
+
+  function drawCard(){
+    var cv=el("cardCanvas"), c=cv.getContext("2d");
+    var W=900,H=1200, dpr=1;
+    cv.width=W; cv.height=H;
+    cv.style.height="auto";
+    var t=THEMES[st.theme];
+    c.direction="rtl"; c.textAlign="center";
+    c.fillStyle=t.bg; c.fillRect(0,0,W,H);
+    /* border */
+    c.strokeStyle=t.accent; c.lineWidth=6; c.strokeRect(38,38,W-76,H-76);
+    c.lineWidth=2; c.strokeRect(56,56,W-112,H-112);
+    /* corner flourishes */
+    [[70,70,1,1],[W-70,70,-1,1],[70,H-70,1,-1],[W-70,H-70,-1,-1]].forEach(function(f){
+      c.strokeStyle=t.accent; c.lineWidth=3;
+      c.beginPath(); c.arc(f[0],f[1],26,0,Math.PI*2); c.stroke();
+      c.beginPath(); c.moveTo(f[0]+f[2]*30,f[1]); c.lineTo(f[0]+f[2]*70,f[1]); c.stroke();
+      c.beginPath(); c.moveTo(f[0],f[1]+f[3]*30); c.lineTo(f[0],f[1]+f[3]*70); c.stroke();
+    });
+    /* small ornament */
+    c.fillStyle=t.accent; c.beginPath(); c.arc(W/2,200,7,0,Math.PI*2); c.fill();
+    c.font="700 34px Tahoma, Arial"; c.fillStyle=t.ink;
+    c.fillText("دعوة", W/2, 280);
+    /* title */
+    var title=el("fTitle").value.trim()||"عزومة";
+    c.font="800 62px Tahoma, Arial"; c.fillStyle=t.ink;
+    wrap(title, W/2, 400, W-220, 70);
+    var sub=el("fSub").value.trim();
+    if(sub){ c.font="400 34px Tahoma, Arial"; c.fillStyle=t.accent; wrap(sub, W/2, 500, W-240, 44); }
+    /* divider */
+    c.strokeStyle=t.accent; c.lineWidth=2;
+    c.beginPath(); c.moveTo(W/2-120,600); c.lineTo(W/2+120,600); c.stroke();
+    c.fillStyle=t.accent; c.beginPath(); c.arc(W/2,600,6,0,Math.PI*2); c.fill();
+    /* details */
+    c.font="700 40px Tahoma, Arial"; c.fillStyle=t.ink;
+    c.fillText(whenText(), W/2, 690);
+    var place=el("fPlace").value.trim();
+    if(place){ c.font="400 36px Tahoma, Arial"; c.fillStyle=t.ink; wrap(place, W/2, 760, W-240, 46); }
+    /* footer signature */
+    c.font="700 30px Tahoma, Arial"; c.fillStyle=t.accent;
+    c.fillText("Eng Amer Karim · AK125", W/2, H-110);
+    c.font="400 24px Tahoma, Arial"; c.fillStyle=t.ink;
+    c.fillText("تشرف بوجودك", W/2, H-70);
+  }
+
+  function wrap(text,cx,y,maxW,lh){
+    var c=el("cardCanvas").getContext("2d");
+    var words=text.split(" "), line="", lines=[];
+    for(var i=0;i<words.length;i++){
+      var test=line?line+" "+words[i]:words[i];
+      if(c.measureText(test).width>maxW && line){ lines.push(line); line=words[i]; } else line=test;
+    }
+    if(line) lines.push(line);
+    for(var j=0;j<lines.length;j++) c.fillText(lines[j],cx,y+j*lh);
+  }
+
+  function update(){
+    drawCard();
+    el("oWhen").textContent=whenText();
+    var d=el("fDate").value;
+    if(d){
+      var dt=new Date(d+"T"+(el("fTime").value||"20:00"));
+      var ms=dt-Date.now();
+      if(ms<=0) el("oLeft").textContent="فات";
+      else el("oLeft").textContent=Math.floor(ms/86400000)+" يوم و"+Math.floor(ms/3600000)%24+" ساعة";
+    } else el("oLeft").textContent="—";
+  }
+
+  el("dl").addEventListener("click",function(){
+    try{
+      var url=el("cardCanvas").toDataURL("image/png");
+      var a=document.createElement("a");
+      a.href=url; a.download="daawa-card.png"; document.body.appendChild(a); a.click(); a.remove();
+      el("msg").textContent="الكارت اتنزّل على جهازك.";
+      ping();
+    }catch(e){ el("msg").textContent="المتصفح منع التنزيل — جرّب من الكمبيوتر."; errs.push("dl:"+e.message); }
+  });
+  el("reset").addEventListener("click",function(){
+    el("fTitle").value="عزومة على العشا";
+    el("fSub").value="جلسة هادية وكلام كتير";
+    el("fPlace").value="البيت — التراس";
+    el("fTime").value="20:00";
+    defaults(); update(); el("msg").textContent="رجعت للافتراضي.";
+  });
+
+  ["fTitle","fSub","fDate","fTime","fPlace"].forEach(function(id){
+    el(id).addEventListener("input",update);
+    el(id).addEventListener("change",update);
+  });
+
+  /* sound */
+  var actx=null, sndOn=false;
+  function ping(){
+    if(!sndOn||!actx) return;
+    var o=actx.createOscillator(), g=actx.createGain();
+    o.type="sine"; o.frequency.value=620;
+    g.gain.value=0.0001; o.connect(g); g.connect(actx.destination);
+    var t=actx.currentTime;
+    g.gain.exponentialRampToValueAtTime(0.07,t+0.01); g.gain.exponentialRampToValueAtTime(0.0001,t+0.25);
+    o.start(t); o.stop(t+0.27);
+  }
+  el("sndBtn").addEventListener("click",function(){
+    sndOn=!sndOn; this.setAttribute("aria-pressed",String(sndOn)); this.textContent=sndOn?"الصوت: شغّال":"الصوت: مقفول";
+    if(sndOn){ if(!actx) actx=new (window.AudioContext||window.webkitAudioContext)(); if(actx.state==="suspended") actx.resume(); ping(); }
+  });
+
+  /* scene: desk with pen and card stand */
+  var sc=el("sceneCanvas"), sx=sc.getContext("2d");
+  function drawScene(ts){
+    var dpr=window.devicePixelRatio||1,w=sc.clientWidth,h=sc.clientHeight;
+    if(sc.width!==Math.round(w*dpr)||sc.height!==Math.round(h*dpr)){ sc.width=Math.round(w*dpr); sc.height=Math.round(h*dpr); }
+    sx.setTransform(dpr,0,0,dpr,0,0); sx.clearRect(0,0,w,h); sx.direction="ltr";
+    var g=sx.createLinearGradient(0,0,0,h);
+    g.addColorStop(0,"#f7e9d8"); g.addColorStop(1,"#e8d3ba");
+    sx.fillStyle=g; sx.fillRect(0,0,w,h);
+    /* desk surface */
+    sx.fillStyle="#c9a87f"; sx.fillRect(0,h*0.62,w,h*0.38);
+    sx.fillStyle="#b8946a"; sx.fillRect(0,h*0.62,w,6);
+    /* small card standing */
+    sx.save(); sx.translate(w*0.5,h*0.72); sx.rotate(-0.03);
+    sx.fillStyle="rgba(0,0,0,0.18)"; sx.fillRect(-w*0.07,h*0.10,w*0.15,h*0.02);
+    sx.fillStyle="#fffaf2"; sx.strokeStyle="#d9bfa4"; sx.lineWidth=2;
+    sx.fillRect(-w*0.075,-h*0.24,w*0.15,h*0.34); sx.strokeRect(-w*0.075,-h*0.24,w*0.15,h*0.34);
+    sx.fillStyle=THEMES[st.theme].accent; sx.fillRect(-w*0.065,-h*0.225,w*0.13,4);
+    sx.fillStyle=THEMES[st.theme].ink; sx.font="700 "+Math.round(h*0.030)+"px Tahoma, Arial"; sx.textAlign="center";
+    sx.fillText("دعوة", 0, -h*0.15);
+    sx.fillStyle="rgba(0,0,0,0.18)";
+    for(var l=0;l<4;l++){ sx.fillRect(-w*0.05,-h*0.10+l*h*0.035,w*0.10,3); }
+    sx.restore();
+    /* pen */
+    sx.save(); sx.translate(w*0.10,h*0.93); sx.rotate(-0.12);
+    sx.fillStyle="rgba(0,0,0,0.18)"; sx.fillRect(4,10,w*0.26,5);
+    sx.fillStyle="#2f4858"; sx.fillRect(0,0,w*0.24,9);
+    sx.fillStyle="#c2703f"; sx.fillRect(w*0.24,0,w*0.03,9);
+    sx.restore();
+    /* coffee cup */
+    sx.fillStyle="rgba(0,0,0,0.15)"; sx.beginPath(); sx.ellipse(w*0.80,h*0.90,w*0.06,7,0,0,Math.PI*2); sx.fill();
+    sx.fillStyle="#f3efe6"; sx.beginPath(); sx.ellipse(w*0.80,h*0.80,w*0.055,h*0.075,0,0,Math.PI*2); sx.fill();
+    sx.fillStyle="#6b4423"; sx.beginPath(); sx.ellipse(w*0.80,h*0.795,w*0.042,h*0.055,0,0,Math.PI*2); sx.fill();
+    /* steam */
+    sx.strokeStyle="rgba(255,255,255,0.45)"; sx.lineWidth=2;
+    for(var s2=0;s2<2;s2++){
+      sx.beginPath();
+      for(var y=0;y<26;y+=4){ var yy=h*0.72-y; sx.lineTo(w*0.80+(s2?8:-8)+Math.sin((ts/500)+y/6)*3, yy); }
+      sx.stroke();
+    }
+    /* AK125 chip */
+    sx.fillStyle="rgba(58,43,38,0.75)"; sx.fillRect(w*0.03,h*0.05,w*0.27,h*0.12);
+    sx.fillStyle="#ffeede"; sx.font="700 "+Math.round(h*0.055)+"px Tahoma, Arial"; sx.textAlign="center"; sx.textBaseline="middle";
+    sx.fillText("Eng Amer Karim · AK125", w*0.165, h*0.112);
+  }
+  function loop(ts){ drawScene(ts); requestAnimationFrame(loop); }
+
+  buildSwatches(); defaults(); update(); requestAnimationFrame(loop);
+  window.addEventListener("resize",function(){ drawScene(performance.now()); });
+
+  window.__daawa={errors:errs,when:whenText,
+    set:function(o){ if(o.title!==undefined) el("fTitle").value=o.title; if(o.sub!==undefined) el("fSub").value=o.sub;
+      if(o.date!==undefined) el("fDate").value=o.date; if(o.time!==undefined) el("fTime").value=o.time;
+      if(o.place!==undefined) el("fPlace").value=o.place; if(o.theme!==undefined) st.theme=o.theme; update(); return whenText(); },
+    png:function(){ return el("cardCanvas").toDataURL("image/png").slice(0,30); },
+    size:function(){ return el("cardCanvas").width+"x"+el("cardCanvas").height; }};
+})();
+</script>
+</body>
+</html>
